@@ -1,0 +1,119 @@
+/* Fondo dinámico animado con colores claros */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(-45deg, #f6d365, #fda085, #a1c4fd, #c2e9fb);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+    color: #333;
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+
+
+
+/* Animación del gradiente */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Contenedor del formulario */
+form {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 400px;
+    margin: 50px auto;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+    backdrop-filter: blur(8px);
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    background-color: #fff;
+}
+
+/* Botón */
+button {
+    background: #a1c4fd;
+    color: #333;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #89acef;
+}
+
+
+/* ESTILIZACIÓN DEL FORMULARIOP */
+
+/* Formulario con transparencia y blur */
+#formRegistro {
+    background: rgba(255, 255, 255, 0.4); /* Transparencia */
+    backdrop-filter: blur(10px); /* Difuminado */
+    -webkit-backdrop-filter: blur(10px); /* Compatibilidad Safari */
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Inputs y textarea */
+#formRegistro input,
+#formRegistro textarea {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(200, 200, 200, 0.4);
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#formRegistro input:focus,
+#formRegistro textarea:focus {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.4);
+}
+
+/* Botones */
+#formRegistro button {
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    color: white;
+    font-weight: bold;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#formRegistro button:hover {
+    background: linear-gradient(90deg, #2563eb, #1d4ed8);
+}
+
+/* Caja de registros */
+#listaRegistros {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
